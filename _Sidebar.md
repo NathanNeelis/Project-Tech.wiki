@@ -1,7 +1,7 @@
 # Block Tech
 
 ## Project Tech
-[Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark).  
+[Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
 [Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Styleguide)
 
 ## Front-End
