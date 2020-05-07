@@ -76,7 +76,7 @@ Font: ff-din-round-web (alternative: arial).
 You have to give some information but a lot is visual. You can actually search and decide to get in contact instead of having to match I think.
 
 
-## Bronnen
+## Sources
 #### Images
 **Image 1**
 Tinder Inc. (z.d.). Logo Tinder [Logo]. Geraadpleegd van.  
