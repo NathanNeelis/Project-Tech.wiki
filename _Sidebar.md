@@ -8,7 +8,7 @@
 
 ## Front-End
 #### Week 2
-[**Research** PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
+[Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
 [Exercises](google.nl)
 
 ## Back-End
