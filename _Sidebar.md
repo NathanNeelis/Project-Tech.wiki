@@ -1,7 +1,7 @@
 # Block Tech
 
 ## Project Tech
-[Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/Week-1)
+[Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/Benchmark)
 
 ## Front-End
 
