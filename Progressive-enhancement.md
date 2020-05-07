@@ -10,16 +10,6 @@ Not everybody has the latest technology, and like a person on the airport can ha
 Heilmann, C. (2012, 16 februari). Progressive enhancement | Christian Heilmann. Geraadpleegd op 7 mei 2020, van http://christianheilmann.com/tag/progressive-enhancement/
 
 
-## Cutting the mustard
-This is the name for a progressive enhancement technique where we develop a very basic experience for the website that uses HTML and only very basic CSS. It does not use JavaScript. 
-By using feature detection we can show this basic version to prehistoric browsers that don't make the cut.
-
-When a browser does make the cut also the javascript gets added in the mix and the class "enhanced" will be added to the HTML tag. By doing that also the enhanced CSS will be added. The JS will be loaded accordingly.
-
-##### Bron
-Veroude, S. (2015, 18 mei). Ontwikkelen met progressive enhancement · Fronteers. Geraadpleegd op 7 mei 2020, van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
-
-
 ## What is Progressive Enhancement?
 Progressive Enhancement (PE) is a strategy for web design that puts his focus on the core web page content. After that, it enhances/adds more technical layers and features to the content as the user his browser/internet allows. 
 
@@ -48,6 +38,9 @@ When you rely on scripts it can result in a blank page or an error.
 #### Feature Check
 Always check if your feature works before using it in your JavaScript.
 
+##### Bron
+Duby, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
 ## Why use progressive enhancement?
 Because you use very basic web technology before adding more complex features you have a very strong foundation.
 Once you are convinced that your core experience is working without heavily relying on network speed, browser, and devices you can start adding complex features.
@@ -55,7 +48,14 @@ Once you are convinced that your core experience is working without heavily rely
 ##### Bron
 Duby, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 
+## Cutting the mustard
+This is the name for a progressive enhancement technique where we develop a very basic experience for the website that uses HTML and only very basic CSS. It does not use JavaScript. 
+By using feature detection we can show this basic version to prehistoric browsers that don't make the cut.
 
+When a browser does make the cut also the javascript gets added in the mix and the class "enhanced" will be added to the HTML tag. By doing that also the enhanced CSS will be added. The JS will be loaded accordingly.
+
+##### Bron
+Veroude, S. (2015, 18 mei). Ontwikkelen met progressive enhancement · Fronteers. Geraadpleegd op 7 mei 2020, van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
 
 
 ## How to start
@@ -65,3 +65,5 @@ Start from a baseline that is accessible for everyone. After that you start addi
 
 ##### Bron
 video2brain. (2012). Progressive Enhancement [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=U38dyJhpUnA
+
+
