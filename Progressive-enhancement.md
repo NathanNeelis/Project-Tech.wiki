@@ -1,3 +1,3 @@
 #Progressive Enhancement
 
-** short explenation**
+**short explanation**
