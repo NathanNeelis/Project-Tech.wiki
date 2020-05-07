@@ -7,7 +7,7 @@
 
 ## Front-End
 #### Week 2
-[**Desk research** PE](google.nl)
+[**Desk research** PE](google.nl)  
 [Exercises](google.nl)
 
 ## Back-End
