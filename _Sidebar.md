@@ -3,7 +3,7 @@
 ## Project Tech
 #### Research
 [Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
-[Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Styleguide)  
+[Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)  
 [Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Jobstories)
 
 ## Front-End
