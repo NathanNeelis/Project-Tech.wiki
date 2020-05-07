@@ -19,7 +19,7 @@ You get to choose if someone is a match based on (multiple) photos and a short d
 * Connect media: You can connect with your Instagram & Spotify.
 
 #### Other remarks:
-Font: ProximaNova 
+Font: ProximaNova. 
 Usability: easy to learn, easy to use.
 
 
@@ -44,7 +44,7 @@ photo enabled, and star ratings.
 * “Endless” scrolling: You can keep on scrolling downwards instead of going through pages.
 
 #### Other remarks:
-Font: Montserrat
+Font: Montserrat. 
 Lots of information, feels more serious and less playful.
 
 
