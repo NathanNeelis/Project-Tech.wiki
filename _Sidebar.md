@@ -4,6 +4,7 @@
 #### Research
 [Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
 [Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Styleguide)
+[Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Jobstories)
 
 ## Front-End
 #### Week 2
