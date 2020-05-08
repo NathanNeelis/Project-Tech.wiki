@@ -15,6 +15,6 @@
 #### Week 2
 
 ## Notes
-[JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
-[CLI]()
-[Markdown]()
+[JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/JSnotes)  
+[CLI](https://github.com/NathanNeelis/Project-Tech/wiki/CLInotes)
+[Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)
