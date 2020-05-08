@@ -13,3 +13,8 @@
 
 ## Back-End
 #### Week 2
+
+## Notes
+[JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
+[CLI]()
+[Markdown]()
