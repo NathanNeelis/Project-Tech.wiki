@@ -16,5 +16,5 @@
 
 ## Notes
 [JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/JSnotes)  
-[CLI](https://github.com/NathanNeelis/Project-Tech/wiki/CLInotes)
-[Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)
+[CLI](https://github.com/NathanNeelis/Project-Tech/wiki/CLInotes)  
+[Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)  
