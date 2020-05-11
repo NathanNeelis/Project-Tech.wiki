@@ -17,8 +17,8 @@
 
 ## Back-End
 #### Week 2
-[Packages]()
-[Serve]()
+[Packages](https://github.com/NathanNeelis/Project-Tech/blob/master/package.json)
+[Serve](https://github.com/NathanNeelis/Project-Tech/blob/master/index.js)
 
 #### Week 3
 ## Notes
