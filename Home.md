@@ -1,1 +1,30 @@
-Welcome to the Project-Tech wiki!
+# Block Tech
+**Welcome to the Project-Tech wiki!**
+
+## Project Tech
+#### Research
+[Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
+[Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Job-stories)  
+[User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)   
+
+#### Design
+[Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)    
+[Wireframes](https://github.com/NathanNeelis/Project-Tech/wiki/Wireframes)  
+
+## Front-End
+#### Week 2
+[Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
+[Exercises](google.nl)
+
+#### Week 3
+
+## Back-End
+#### Week 2
+[Packages](https://github.com/NathanNeelis/Project-Tech/blob/master/package.json)  
+[Serve](https://github.com/NathanNeelis/Project-Tech/blob/master/index.js)
+
+#### Week 3
+## Notes
+[JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/JSnotes)  
+[CLI](https://github.com/NathanNeelis/Project-Tech/wiki/CLInotes)  
+[Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)  
