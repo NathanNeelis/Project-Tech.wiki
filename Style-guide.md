@@ -91,3 +91,7 @@ Piacquadio, A. (2020). Geroosterd restaurant man paar [Foto]. Geraadpleegd van h
 
 **image 8**
 Freepik. (z.d.-a). Happy young couple playing boardgame wooden table [Foto]. Geraadpleegd van https://www.freepik.com/free-photo/happy-young-couple-playing-boardgame-wooden-table_4512959.htm#page=1&query=boardgame&position=8
+
+### Icon
+**Icon logo**
+Cornet, J. (z.d.). Friendship [Icoon]. Geraadpleegd van https://thenounproject.com/search/?q=friendship&i=646930
