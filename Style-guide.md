@@ -5,13 +5,13 @@
 
 ## Concept
 
+Friendship is a dating service, not meant for romantic relationships but for friendships. Often people feel alone and would like to get in touch with people that have the same interest. 
 
-What is my concept for the dating service?
+Friendship is the solution for them. With friendship you’ll create a profile with your interests, for example, going to the gym, playing board games, or videogames, or gardening. 
 
-Several thoughts for now:
-* Looking for specific interests
-* Subculture specific matching
-* Sport-specific matching
+After you have created your profile, you’ll be able to search other profiles for specific interests. Let’s say you would like to play a board game, in the filter function you will let our database know to filter out people that are also interested in board games. 
+
+When you find some suitable matches also based on age, location, and maybe even gender, you can get in contact with other “board gamers” and see if they’re up for a game.
 
 
 ## Logo
