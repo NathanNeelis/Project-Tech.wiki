@@ -3,9 +3,11 @@
 ## Project Tech
 #### Research
 [Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
-[Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)  
 [Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Job-stories)  
-[User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)  
+[User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)   
+
+#### Design
+[Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)    
 [Wireframes](https://github.com/NathanNeelis/Project-Tech/wiki/Wireframes)  
 
 ## Front-End
