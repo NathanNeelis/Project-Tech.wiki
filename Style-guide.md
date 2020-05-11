@@ -1,5 +1,5 @@
 # Style guide
-**This style guide is not yet finished. The ideas are set, but will probably change in time. Also, I have not yet named my dating service yet. Also depending on the creating of the webpages, the style guide might slightly be altered.**
+** Friendship is a dating service made for a school project named: "Project-tech". The information below gives you a rough idea of the concept and shows the guidelines for the design. Depending on the creating of the webpages, the style guide might slightly be altered.**
 
 ![Style guide concept](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide.jpg)
 
