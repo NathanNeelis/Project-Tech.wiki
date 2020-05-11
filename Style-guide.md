@@ -88,3 +88,6 @@ Burst. (z.d.). Afspraakje [Foto]. Geraadpleegd van https://www.pexels.com/nl-nl/
 
 **Image 7**  
 Piacquadio, A. (2020). Geroosterd restaurant man paar [Foto]. Geraadpleegd van https://www.pexels.com/nl-nl/foto/geroosterd-restaurant-man-paar-3756623/
+
+**image 8**
+Freepik. (z.d.-a). Happy young couple playing boardgame wooden table [Foto]. Geraadpleegd van https://www.freepik.com/free-photo/happy-young-couple-playing-boardgame-wooden-table_4512959.htm#page=1&query=boardgame&position=8
