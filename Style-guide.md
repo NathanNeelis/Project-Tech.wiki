@@ -13,6 +13,7 @@ After you have created your profile, you’ll be able to search other profiles f
 
 When you find some suitable matches also based on age, location, and maybe even gender, you can get in contact with other “board gamers” and see if they’re up for a game.
 
+![Style guide concept](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide2.jpg)
 
 ## Logo
 The logo is a wordmark with an icon. 
@@ -20,7 +21,7 @@ In about 90% of all cases, they are used together. There are some exceptions how
 
 You may use the icon logo when:  
 * There is seriously limited space. 
-	Example: Favicon
+	Example: App icon or Favicon
 * The core content of the location is more than obviously branded by our brand. So there is no extra need for communicating our full logo.
 ![Style guide logo](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide3.jpg)
 
