@@ -1,7 +1,7 @@
 # Style guide
 **Friendship is a dating service made for a school project named: "Project-tech". The information below gives you a rough idea of the concept and shows the guidelines for the design. Depending on the creating of the webpages, the style guide might slightly be altered.**
 
-![Style guide concept](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide.jpg)
+![Style guide concept](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/guide/Styleguide.jpg)
 
 ## Concept
 
@@ -13,7 +13,7 @@ After you have created your profile, you’ll be able to search other profiles f
 
 When you find some suitable matches also based on age, location, and maybe even gender, you can get in contact with other “board gamers” and see if they’re up for a game.
 
-![Style guide concept](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide2.jpg)
+![Style guide concept](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/guide/Styleguide2.jpg)
 
 ## Logo
 The logo is a wordmark with an icon. 
@@ -23,7 +23,7 @@ You may use the icon logo when:
 * There is seriously limited space. 
 	Example: App icon or Favicon
 * The core content of the location is more than obviously branded by our brand. So there is no extra need for communicating our full logo.
-![Style guide logo](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide3.jpg)
+![Style guide logo](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/guide/Styleguide3.jpg)
 
 ## Color
 The color range we use exists out of primary and secondary colors. 
@@ -31,7 +31,7 @@ The main focus of our branding is, of course, the primary colors. But the highli
 
 Also in our range are the color used for texts. We use dark grey coloring for all our texts. Except when the background is colored. Then it is diap (white) for readability and accessibility purposes.
 
-![Style guide color](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide4.jpg)
+![Style guide color](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/guide/Styleguide4.jpg)
 
 ## Typography
 To keep the website clean and readable we only use 2 different fonts.  
@@ -40,7 +40,7 @@ For all the other texts we use Open Sans. This is a sans serif that is very open
 
 These may change during the creation of the webpages.
 
-![Style guide Typography](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide5.jpg)
+![Style guide Typography](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/guide/Styleguide5.jpg)
 
 ## Style elements
 We use a card arrangement with rounded corners and an all-around drop-shadow. 
@@ -49,7 +49,7 @@ For specific terminology, we will use icons in front of the text.
 So for example, we will use an icon of a phone before the phone number. 
 Always use icons out of our library or ask the lead design if a new one can be created for your specific purpose.
 
-![Style guide Style elements](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide6.jpg)
+![Style guide Style elements](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/guide/Styleguide6.jpg)
 
 ## Photography 
 Users of our dating service have a central place in our photography. 
@@ -59,7 +59,7 @@ In general, our users are happy and are excited to start meeting others. This al
 
 The composition of the photography exists of a user in different kinds of settings. The individual in the photo doesn't get cut off and is at least visible for the face and part of the shoulders. Depending on the setting, more may be visible of the individual or duo on a date.
 
-![Style guide Photography](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/Styleguide7.jpg)
+![Style guide Photography](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/guide/Styleguide7.jpg)
 
 ## Sources
 
