@@ -5,6 +5,7 @@
 [Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
 [Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Job-stories)  
 [User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)   
+[Linters](https://github.com/NathanNeelis/Project-Tech/wiki/Linters)  
 
 #### Design
 [Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)    
