@@ -6,6 +6,7 @@
 [Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
 [Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Job-stories)  
 [User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)   
+[Linters](https://github.com/NathanNeelis/Project-Tech/wiki/Linters)  
 
 #### Design
 [Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)    
@@ -14,7 +15,7 @@
 ## Front-End
 #### Week 2
 [Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
-[Exercises](google.nl)
+[Exercises](https://github.com/NathanNeelis/Project-Tech/tree/master/Exercises)
 
 #### Week 3
 
@@ -27,4 +28,4 @@
 ## Notes
 [JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/JSnotes)  
 [CLI](https://github.com/NathanNeelis/Project-Tech/wiki/CLInotes)  
-[Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)  
+[Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)   
