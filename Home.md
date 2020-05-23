@@ -7,6 +7,7 @@
 [Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Job-stories)  
 [User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)   
 [Linters](https://github.com/NathanNeelis/Project-Tech/wiki/Linters)  
+[Requirement list](https://github.com/NathanNeelis/Project-Tech/wiki/Requirement-list)  
 
 #### Design
 [Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)    
@@ -28,4 +29,4 @@
 ## Notes
 [JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/JSnotes)  
 [CLI](https://github.com/NathanNeelis/Project-Tech/wiki/CLInotes)  
-[Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)   
+[Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)  
