@@ -21,8 +21,8 @@
 #### Week 3
 [Exercises](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
 
-#### week 4
-[Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)
+#### Week 4
+[Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
 [Research HOF](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)
 
 ## Back-End
