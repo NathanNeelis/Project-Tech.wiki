@@ -11,15 +11,19 @@
 #### Design
 [Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)    
 [Wireframes](https://github.com/NathanNeelis/Project-Tech/wiki/Wireframes)  
+[Static website](https://github.com/NathanNeelis/Project-Tech/tree/master/static/HTML%20files)  
 
 ## Front-End
 #### Week 2
 [Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
-[Exercises](https://github.com/NathanNeelis/Project-Tech/tree/master/Exercises)
+[Exercises](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/elements-by-tag-name.html)
 
 #### Week 3
-[Static website](https://github.com/NathanNeelis/Project-Tech/tree/master/static/HTML%20files)   
+[Exercises](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
 
+#### week 4
+[Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)
+[Research HOF](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)
 
 ## Back-End
 #### Week 2
