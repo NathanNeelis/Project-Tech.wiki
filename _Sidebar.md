@@ -25,6 +25,8 @@
 [Serve](https://github.com/NathanNeelis/Project-Tech/blob/master/index.js)
 
 #### Week 3
+[Templating](https://github.com/NathanNeelis/Project-Tech/tree/master/view)  
+
 ## Notes
 [JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/JSnotes)  
 [CLI](https://github.com/NathanNeelis/Project-Tech/wiki/CLInotes)  
