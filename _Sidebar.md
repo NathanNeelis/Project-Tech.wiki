@@ -18,6 +18,8 @@
 [Exercises](https://github.com/NathanNeelis/Project-Tech/tree/master/Exercises)
 
 #### Week 3
+[Static website](https://github.com/NathanNeelis/Project-Tech/tree/master/static/HTML%20files)   
+__I moved my HTML files into a different folder because of my templating files.__  
 
 ## Back-End
 #### Week 2
