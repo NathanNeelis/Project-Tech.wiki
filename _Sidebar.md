@@ -9,6 +9,7 @@
 [Linters](https://github.com/NathanNeelis/Project-Tech/wiki/Linters)  
 [Templating](https://github.com/NathanNeelis/Project-Tech/wiki/Templating)  
 [Editors | Extensions](https://github.com/NathanNeelis/Project-Tech/wiki/Editors-%7C-Extensions)  
+[Packages](https://github.com/NathanNeelis/Project-Tech/wiki/Packaging)  
 
 
 #### Design
