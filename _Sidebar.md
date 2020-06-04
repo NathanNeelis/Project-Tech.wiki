@@ -26,7 +26,15 @@
 
 #### Week 4
 [Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
-[Research HOF](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)
+[Research HOF](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
+
+#### Week 5
+[Research Prototype](https://github.com/NathanNeelis/Project-Tech/wiki)  
+[Research Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki)  
+[Research Closures]((https://github.com/NathanNeelis/Project-Tech/wiki)  
+
+#### Week 6
+[Async programming](https://github.com/NathanNeelis/Project-Tech/wiki)  
 
 ## Back-End
 #### Week 2
