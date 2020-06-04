@@ -4,14 +4,16 @@
 #### Research
 [Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
 [Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Job-stories)  
-[User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)   
+[User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow) 
+[Requirement list](https://github.com/NathanNeelis/Project-Tech/wiki/Requirement-list)    
 [Linters](https://github.com/NathanNeelis/Project-Tech/wiki/Linters)  
-[Requirement list](https://github.com/NathanNeelis/Project-Tech/wiki/Requirement-list)  
+[Templating](https://github.com/NathanNeelis/Project-Tech/wiki/Templating)  
+
 
 #### Design
 [Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)    
 [Wireframes](https://github.com/NathanNeelis/Project-Tech/wiki/Wireframes)  
-[Static website](https://github.com/NathanNeelis/Project-Tech/tree/master/static/HTML%20files)  
+[Static website](https://github.com/NathanNeelis/Project-Tech/tree/master/static/HTMLfiles)  
 
 ## Front-End
 #### Week 2
