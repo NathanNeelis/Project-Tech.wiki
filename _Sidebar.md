@@ -19,10 +19,10 @@
 ## Front-End
 #### Week 2
 [Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
-[Exercises](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/elements-by-tag-name.html)
+[Exercises Tagname](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/elements-by-tag-name.html)
 
 #### Week 3
-[Exercises](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
+[Exercises Mousetrail](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
 
 #### Week 4
 [Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
