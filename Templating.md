@@ -28,7 +28,7 @@ These pages are build out of includes. Smaller bits of code that you will find i
         <% } %>
 ```
 
-This code lets me loop over all my data in my database. From each object in my database it will render a profile card that exists out of profile picture, first name, age, and location. The whole card is also linked to the profile page itself. 
+This code lets me loop over all my data in my database. For each object in my database it will render a profile card that exists out of profile picture, first name, age, and location. The whole card is also linked to the profile page itself. 
 
 ![gif of app](https://raw.githubusercontent.com/NathanNeelis/Project-Tech/master/Styleguide/app/friendship-responsive.gif)
 
