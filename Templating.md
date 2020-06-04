@@ -56,3 +56,9 @@ This function is really useful in my opinion. Because of the includes you only h
   <%- include('includes/scripts.ejs'); %>
 </body> 
 ```
+
+## Resources
+ESLint. (n.d.). Getting Started with ESLint. Retrieved from https://eslint.org/docs/user-guide/getting-started   
+ESLint. (n.d.-b). List of available rules. Retrieved from https://eslint.org/docs/rules/  
+Prettier. (n.d.). What is Prettier? · Prettier. Retrieved from https://prettier.io/docs/en/index.html  
+NPM, & Prettier. (2020, April 21). npm: prettier. Retrieved from https://www.npmjs.com/package/prettier
