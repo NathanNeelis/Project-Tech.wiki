@@ -7,10 +7,23 @@
 Before I started building my Friendship app, I always used Brackets to code. 
 It is a very accessible editor that has some useful Extensions. However, it was time for a change. I had to get out of my comfort zone from Brackets and start using a different editor. Not because brackets didn't suffice, but I wanted to know what else was out there. 
   
+Features:
+* Inline editor
+* Live preview
+* Extensive range of extensions
+* W3C validation
+* Git integration
+  
 
 #### Atom
 After Brackets I downloaded Atom. Not for any reason, but just to try it out. 
 I wrote a few lines of code using Atom and before I got to downloading useful extensions I shut the app down and just never started it up again.
+
+Features:
+* Git integration
+* Cross platfrom (Wow! That sounds very awesome)
+* Find and replace 
+* Multiple planes (split screen)
   
 #### Visual Studio Code
 The reason I never started Atom back up is; Visual Studio Code. What an amazing editor this is.  
@@ -21,6 +34,13 @@ Now I don't have to switch back and forth from coder to terminal. It's all in on
   
 Another very awesome feature is the split editor feature. I actually use it almost every time I am coding.  
 For example, I can open my CSS stylesheet two times. So I have one screen with my standard styling and another screen with my responsive code. This way I can work a lot faster than having to scroll up and down all the time.
+
+Features:
+* Git integration
+* Split screen
+* Terminal + terminal splitscreen
+* Debugging
+* Extensible and customizable
 
 
 ## Extensions
