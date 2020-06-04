@@ -1,3 +1,31 @@
 ## Editors
+#### Brackets
+Before I started building my Friendship app, I always used Brackets to code. 
+It is a very accessible editor that has some useful Extensions.  
+However, it was time for a change. I had to get out of my comfort zone from Brackets and start using a different editor. Not because brackets didn't suffice, but I wanted to know what else was out there. 
+
+#### Atom
+After Brackets I downloaded Atom. Not for any reason, but just to try it out. 
+I wrote a few lines of code using Atom and before I got to downloading useful extensions I shut the app down and just never started it up again.
+
+#### Visual Studio Code
+The reason I never started Atom back up is; Visual Studio Code. What an amazing editor this is.  
+I had to get used to it, get comfortable downloading extensions, and make the editor my new home.  
+But the main reason I started using VSC is the terminal function in the editor.  
+Now I don't have to switch back and forth from coder to terminal. It's all in one place, and I can actually open more terminals than one.  
+Another very awesome feature is the split editor feature. I actually use it almost every time I am coding.  
+For example, I can open my CSS stylesheet two times. So I have one screen with my standard styling and another screen with my responsive code. This way I can work a lot faster than having to scroll up and down all the time.
+
 
 ## Extensions
+* [Material theme](https://github.com/material-theme/vsc-material-theme)
+* [Material Icon theme](https://github.com/PKief/vscode-material-icon-theme)
+* [Bracket pair colorizer](https://github.com/CoenraadS/Bracket-Pair-Colorizer-2)
+* [Indent-rainbow](https://github.com/oderwat/vscode-indent-rainbow)
+* [Auto Rename Tag](https://github.com/formulahendry/vscode-auto-rename-tag)
+* [Prettier](https://github.com/prettier/prettier-vscode)
+  
+For inspiration on extensions in VSC, I watched a youtube video with some recommendations.
+The themes are to make my editor more like "home" and to my liking.  
+Bracket pair and indent rainbow help me with the visual side of the structure. I can quickly see what belongs together and where new code blocks begin or end.  
+The auto rename tag is a great find! It renames the other pair of the tag that I am changing. So if I want to change a <h1> to an <h4> it automatically changes the </..> as well.
