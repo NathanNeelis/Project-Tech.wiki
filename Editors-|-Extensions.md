@@ -65,4 +65,7 @@ codeSTACKr. (2019). Top 10 Best VS Code Extensions (2020) [Videofile]. YouTube.
 Retrieved from https://www.youtube.com/watch?v=c5GAS_PMXDs  
 Atom. (n.d.). Atom logo [Logo]. Retrieved from https://www.brandeps.com/logo/A/Atom-01  
 Brackets. (n.d.). Brackets logo [Logo]. Retrieved from https://logodix.com/logo/1666759.jpg  
-Visual Studio Code. (n.d.). Visual Studio Code logo [logo]. Retrieved from https://blogs.syntaxsofts.com/assets/thumbnails/blog-4/blog-header.png
+Visual Studio Code. (n.d.). Visual Studio Code logo [logo]. Retrieved from https://blogs.syntaxsofts.com/assets/thumbnails/blog-4/blog-header.png  
+Atom. (n.d.-a). A hackable text editor for the 21st Century. Retrieved 4 June 2020, from https://atom.io/  
+Brackets. (n.d.-a). Brackets. Retrieved 4 June 2020, from http://brackets.io/  
+Visual Studio Code. (2016, April 14). Visual Studio Code - Code Editing. Redefined. Retrieved 4 June 2020, from https://code.visualstudio.com/
