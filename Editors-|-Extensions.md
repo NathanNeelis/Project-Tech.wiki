@@ -1,12 +1,17 @@
 ## Editors
+<img src="https://logodix.com/logo/1666759.jpg" width="150">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSgvPn9ttgHjaPWTE68WOV36viFsEvqz3F02A5iRzCJLoDIDqek&usqp=CAU" width="100">
+<img src="https://blogs.syntaxsofts.com/assets/thumbnails/blog-4/blog-header.png" width="200">
+
 #### Brackets
 Before I started building my Friendship app, I always used Brackets to code. 
 It is a very accessible editor that has some useful Extensions. However, it was time for a change. I had to get out of my comfort zone from Brackets and start using a different editor. Not because brackets didn't suffice, but I wanted to know what else was out there. 
+  
 
 #### Atom
 After Brackets I downloaded Atom. Not for any reason, but just to try it out. 
 I wrote a few lines of code using Atom and before I got to downloading useful extensions I shut the app down and just never started it up again.
-
+  
 #### Visual Studio Code
 The reason I never started Atom back up is; Visual Studio Code. What an amazing editor this is.  
 I had to get used to it, get comfortable downloading extensions, and make the editor my new home.  
@@ -34,3 +39,10 @@ The auto rename tag is a great find! It renames the other pair of the tag that I
 #### Screenshot of my editor
 
 ![image](https://raw.githubusercontent.com/NathanNeelis/Project-Tech/master/Styleguide/editor/editor_nathan.png)
+
+## resources
+codeSTACKr. (2019). Top 10 Best VS Code Extensions (2020) [Videofile]. YouTube.  
+Retrieved from https://www.youtube.com/watch?v=c5GAS_PMXDs  
+Atom. (n.d.). Atom logo [Logo]. Retrieved from https://www.brandeps.com/logo/A/Atom-01  
+Brackets. (n.d.). Brackets logo [Logo]. Retrieved from https://logodix.com/logo/1666759.jpg  
+Visual Studio Code. (n.d.). Visual Studio Code logo [logo]. Retrieved from https://blogs.syntaxsofts.com/assets/thumbnails/blog-4/blog-header.png
