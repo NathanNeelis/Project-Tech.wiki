@@ -17,19 +17,19 @@ And the statement that people shouldn't be discussing how code should look like 
 Maybe it's an idea to use both prettier and ESlint in the future.  
 
 
-### How to integrate this in your project
-First you need to decide how you want your code to be consistent. 
-Make some basic rules as: Single quotes, use a semicolon,  write the code is ES6.
-Along the way I can always add more rules when I'm getting more confident in JavaScript.
+### How to integrate this into your project
+First, you need to decide how you want your code to be consistent. 
+Make some basic rules like: Single quotes, use a semicolon,  write the code in ES6.
+Along the way, I can always add more rules when I'm getting more confident in JavaScript.
 
 
 ### Syntax & stylistic errors.
-Syntax errors are the errors that will fail your code from working. For example an incorrectly written function, or wrongly spelled variable names.
+Syntax errors are the errors that will fail your code from working. For example, an incorrectly written function, or wrongly spelled variable names.
 Stylistic errors however are there to help you write your code consistent. As mentioned above, it handles a set of rules that will help you be consistent. 
 
 
-### Investigate EditorConfig. What could be the advantage of using it alongside a linter in your project?
-Here I drew a blank.. I got to ask the teacher later on.
+### Conclusion
+Which editor I used.
 
 
 ## resources:
