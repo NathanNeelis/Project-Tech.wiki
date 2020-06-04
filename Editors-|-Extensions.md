@@ -12,7 +12,9 @@ I wrote a few lines of code using Atom and before I got to downloading useful ex
 The reason I never started Atom back up is; Visual Studio Code. What an amazing editor this is.  
 I had to get used to it, get comfortable downloading extensions, and make the editor my new home.  
 But the main reason I started using VSC is the terminal function in the editor.  
+  
 Now I don't have to switch back and forth from coder to terminal. It's all in one place, and I can actually open more terminals than one.  
+  
 Another very awesome feature is the split editor feature. I actually use it almost every time I am coding.  
 For example, I can open my CSS stylesheet two times. So I have one screen with my standard styling and another screen with my responsive code. This way I can work a lot faster than having to scroll up and down all the time.
 
@@ -29,3 +31,7 @@ For inspiration on extensions in VSC, I watched a youtube video with some recomm
 The themes are to make my editor more like "home" and to my liking.  
 Bracket pair and indent rainbow help me with the visual side of the structure. I can quickly see what belongs together and where new code blocks begin or end.  
 The auto rename tag is a great find! It renames the other pair of the tag that I am changing. So if I want to change a <h1> to an <h4> it automatically changes the </..> as well.
+
+#### Screenshot of my editor
+
+![image](https://raw.githubusercontent.com/NathanNeelis/Project-Tech/master/Styleguide/editor/editor_nathan.png)
