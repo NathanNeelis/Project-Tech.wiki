@@ -30,7 +30,7 @@ For example, I can open my CSS stylesheet two times. So I have one screen with m
 For inspiration on extensions in VSC, I watched a youtube video with some recommendations.
 The themes are to make my editor more like "home" and to my liking.  
 Bracket pair and indent rainbow help me with the visual side of the structure. I can quickly see what belongs together and where new code blocks begin or end.  
-The auto rename tag is a great find! It renames the other pair of the tag that I am changing. So if I want to change a <h1> to an <h4> it automatically changes the </..> as well.
+The auto rename tag is a great find! It renames the other pair of the tag that I am changing. So if I want to change a `<h1>` to an `<h4>` it automatically changes the `</..>` as well.
 
 #### Screenshot of my editor
 
