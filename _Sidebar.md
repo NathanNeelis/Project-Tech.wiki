@@ -36,6 +36,5 @@
 [Templating](https://github.com/NathanNeelis/Project-Tech/tree/master/view)  
 
 ## Notes
-[JavaScript](https://github.com/NathanNeelis/Project-Tech/wiki/JSnotes)  
 [CLI](https://github.com/NathanNeelis/Project-Tech/wiki/CLInotes)  
 [Markdown](https://github.com/NathanNeelis/Project-Tech/wiki/MDnotes)  
