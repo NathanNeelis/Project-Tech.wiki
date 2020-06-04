@@ -58,8 +58,13 @@ This function is really useful in my opinion. Because of the includes you only h
 ```
 
 ## Resources
-ESLint. (n.d.). Getting Started with ESLint. Retrieved from https://eslint.org/docs/user-guide/getting-started   
-ESLint. (n.d.-b). List of available rules. Retrieved from https://eslint.org/docs/rules/  
-Prettier. (n.d.). What is Prettier? · Prettier. Retrieved from https://prettier.io/docs/en/index.html  
-NPM, & Prettier. (2020, April 21). npm: prettier. Retrieved from https://www.npmjs.com/package/prettier  
-Freepik. (n.d.-b). Iphone [illustratie]. Retrieved from https://www.freepik.com/free-photos-vectors/technology
+EJS. (z.d.). EJS getting started guide. Geraadpleegd op 14 mei 2020, van https://ejs.co/#install
+
+stackoverflow, & Hulha, r. (2011, 23 maart). Why isn’t express-js setting the Content-Type header? 
+Geraadpleegd op 14 mei 2020, van https://stackoverflow.com/questions/5400761/why-isnt-express-js-setting-the-content-type-header
+
+Express. (2017?). Express routing. Geraadpleegd op 14 mei 2020, van https://expressjs.com/en/guide/routing.html
+
+Hulha, R. (2014, 9 april). Loop through JSON in EJS. Geraadpleegd op 15 mei 2020, van https://stackoverflow.com/questions/22952044/loop-through-json-in-ejs
+
+De Vries, D. (2020). Cmda-bt/be-course-19-20 example exrpess server [Example express server]. Geraadpleegd van https://github.com/cmda-bt/be-course-19-20/tree/master/examples/express-server
