@@ -29,7 +29,24 @@ Stylistic errors however are there to help you write your code consistent. As me
 
 
 ### Conclusion
-Which editor I used.
+As of this moment, I still don't feel comfortable using a Linter. Setting up ESLint was a bit confusing because I got really confused by the questions you have to answer when you set up the dev dependency.  But in the end, I got there and I could start setting up my eslintrc file with my specific rules.  
+  
+I started off with making some basic rules;
+* always use double quotes;
+* always use a semicolon;
+  
+But apart from my rules, I still got a bunch of errors working in the Back-End JavaScript which annoyed me a lot.
+Hopefully, once I get started on my client-side Javascript my linter will actually be useful.
+  
+I also read the documentation on Prettier. And this was actually something I got very excited about.
+In a [Youtube video](https://www.youtube.com/watch?v=hkfBvpEfWdA) the founder of Prettier introduced this code formatting function. He talked about how everyone writes in his own style of code, and that there are many unnecessary discussions about how code should look like. And Prettier is the solution, don't argue which code is better, just use prettier. And that is what convinced me to use it.
+  
+So to finish my conclusion:  
+I started using ESLint with some basic rules. I also use Prettier to format my code.
+It is still a work in progress, along the way I probably write some other rules in my ESLint book that will help me write better code.  
+  
+
+![Prettier](https://media1.tenor.com/images/8499d1a678b3ec4ce365044239f7b2bf/tenor.gif)
 
 
 ## resources:
@@ -47,3 +64,4 @@ Geraadpleegd van https://www.youtube.com/watch?v=hkfBvpEfWdA
 
 Prettier. (z.d.). What is Prettier? · Prettier. Geraadpleegd op 23 mei 2020, van https://prettier.io/docs/en/index.html
 
+Tenor. (n.d.). Prettier [GIF]. Retrieved from https://media1.tenor.com/images/8499d1a678b3ec4ce365044239f7b2bf/tenor.gif  
