@@ -8,6 +8,7 @@
 [Requirement list](https://github.com/NathanNeelis/Project-Tech/wiki/Requirement-list)    
 [Linters](https://github.com/NathanNeelis/Project-Tech/wiki/Linters)  
 [Templating](https://github.com/NathanNeelis/Project-Tech/wiki/Templating)  
+[Editorss | Extensions](https://github.com/NathanNeelis/Project-Tech/wiki/Editors-%7C-Extensions)  
 
 
 #### Design
