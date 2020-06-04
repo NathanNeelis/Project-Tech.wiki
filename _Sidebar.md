@@ -4,7 +4,7 @@
 #### Research
 [Benchmark](https://github.com/NathanNeelis/Project-Tech/wiki/PT-Benchmark)  
 [Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Job-stories)  
-[User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow) 
+[User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)  
 [Requirement list](https://github.com/NathanNeelis/Project-Tech/wiki/Requirement-list)    
 [Linters](https://github.com/NathanNeelis/Project-Tech/wiki/Linters)  
 [Templating](https://github.com/NathanNeelis/Project-Tech/wiki/Templating)  
