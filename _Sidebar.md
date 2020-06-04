@@ -15,7 +15,7 @@
 #### Design
 [Styleguide](https://github.com/NathanNeelis/Project-Tech/wiki/Style-guide)    
 [Wireframes](https://github.com/NathanNeelis/Project-Tech/wiki/Wireframes)  
-[Static website](https://github.com/NathanNeelis/Project-Tech/tree/master/static/HTMLfiles)  
+[Static website](https://nathanneelis.github.io/Project-Tech/static/HTMLfiles/)  
 
 ## Front-End
 #### Week 2
