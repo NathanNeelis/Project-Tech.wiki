@@ -42,8 +42,7 @@ I also read the documentation on Prettier. And this was actually something I got
 In a [Youtube video](https://www.youtube.com/watch?v=hkfBvpEfWdA) the founder of Prettier introduced this code formatting function. He talked about how everyone writes in his own style of code, and that there are many unnecessary discussions about how code should look like. And Prettier is the solution, don't argue which code is better, just use prettier. And that is what convinced me to use it.
   
 So to finish my conclusion:  
-I started using ESLint with some basic rules. I also use Prettier to format my code.
-It is still a work in progress, along the way I probably write some other rules in my ESLint book that will help me write better code.  
+I started using ESLint with some basic rules, because of its extensive documentation. I also use Prettier to format my code. It is still a work in progress, along the way I probably write some other rules in my ESLint book that will help me write better code.  
   
 
 ![Prettier](https://media1.tenor.com/images/8499d1a678b3ec4ce365044239f7b2bf/tenor.gif)
