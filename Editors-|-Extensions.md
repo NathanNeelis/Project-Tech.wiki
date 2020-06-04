@@ -1,8 +1,7 @@
 ## Editors
 #### Brackets
 Before I started building my Friendship app, I always used Brackets to code. 
-It is a very accessible editor that has some useful Extensions.  
-However, it was time for a change. I had to get out of my comfort zone from Brackets and start using a different editor. Not because brackets didn't suffice, but I wanted to know what else was out there. 
+It is a very accessible editor that has some useful Extensions. However, it was time for a change. I had to get out of my comfort zone from Brackets and start using a different editor. Not because brackets didn't suffice, but I wanted to know what else was out there. 
 
 #### Atom
 After Brackets I downloaded Atom. Not for any reason, but just to try it out. 
