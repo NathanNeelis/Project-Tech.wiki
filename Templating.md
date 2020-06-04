@@ -35,7 +35,7 @@ This code lets me loop over all my data in my database. For each object in my da
 ### Another code example is my homepage.  
 This page exists out of includes.  
 I am a big fan of includes, I think it makes your code very structured and that is how I like to work.  
-This function is really useful in my opinion. Because of the includes you only have one place to store the code and to change it when needed. Then it will apply it everywhere you have included it. It saves a lot of time and is less prone to error.
+This function is really useful in my opinion. Because of the includes you only have one place to store the code and to change it when needed. After you have updated an include, it will apply the change everywhere you have included the specific part. It saves a lot of time and is less prone to error.
 ```  
 <%- include('includes/head.ejs'); %>
 
