@@ -43,8 +43,16 @@ These may change during the creation of the webpages.
 ![Style guide Typography](https://github.com/NathanNeelis/Project-Tech/blob/master/Styleguide/guide/Styleguide5.jpg)
 
 ## Style elements
-We use a card arrangement with rounded corners and an all-around drop-shadow. 
+We use a card arrangement with rounded corners and neumorphism.  
 
+#### Neumorphism
+Neumorphism combines developments of flat design and skeuomorphism. Neumorphism, or soft UI, is a visual style that combines background colors, shapes, gradients, highlights, and shadows to ensure graphic intense buttons and switches. All that allows achieving a soft, extruded plastic look, and almost 3D styling.  
+  
+This way, neumorphic cards, buttons, progress bars have a dark box-shadow below and a light box-shadow above, which creates the look and feel that user interface components are being pushed through a display.  
+
+You can use [this website](https://neumorphism.io) as a helping hand for neumorphism.
+
+#### Icons
 For specific terminology, we will use icons in front of the text.
 So for example, we will use an icon of a phone before the phone number. 
 Always use icons out of our library or ask the lead design if a new one can be created for your specific purpose.
@@ -95,4 +103,8 @@ Freepik. (z.d.-a). Happy young couple playing boardgame wooden table [Foto]. Ger
 
 ### Icon
 **Icon logo**
-Cornet, J. (z.d.). Friendship [Icoon]. Geraadpleegd van https://thenounproject.com/search/?q=friendship&i=646930
+Cornet, J. (z.d.). Friendship [Icoon]. Geraadpleegd van https://thenounproject.com/search/?q=friendship&i=646930  
+
+### Research
+**Neumorphism**  
+openGeeksLab, D. D. F. (2020, March 2). Neumorphism. The Next Big Thing In UI Design? Retrieved 4 June 2020, from https://medium.com/@openGeeksLab/neumorphism-the-next-big-thing-in-ui-design-11e703df3ab0
