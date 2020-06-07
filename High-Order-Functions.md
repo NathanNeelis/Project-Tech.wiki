@@ -124,8 +124,12 @@ const count = users.reduce((tally, user) => {
 ```
 
 ## Resources
-https://developer.mozilla.org/en-US/docs/Glossary/Callback_function  
-https://eloquentjavascript.net/05_higher_order.html  
-https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function  
-https://stackoverflow.com/questions/53106132/find-average-of-an-array-of-objects  
-https://www.freecodecamp.org/news/reduce-f47a7da511a9/  
+MDN. (2020a, January 3). Callback function. Retrieved 7 June 2020, from https://developer.mozilla.org/en-US/docs/Glossary/Callback_function  
+  
+EloquentJavascript. (n.d.). Higher-Order Functions :: Eloquent JavaScript. Retrieved 7 June 2020, from https://eloquentjavascript.net/05_higher_order.html  
+  
+MDN. (2020b, January 3). First-class Function. Retrieved 7 June 2020, from https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function  
+  
+StackOverflow. (2018, November 1). find average of an array of objects. Retrieved 7 June 2020, from https://stackoverflow.com/questions/53106132/find-average-of-an-array-of-objects+  
+  
+FreeCodeCamp. (2019, October 3). A Guide To The Reduce Method In Javascript​ Retrieved 7 June 2020, from https://www.freecodecamp.org/news/reduce-f47a7da511a9/   
