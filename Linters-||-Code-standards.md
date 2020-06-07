@@ -113,7 +113,31 @@ When you close the IF statement, open the ELSE statement on the same line, so yo
     }
   }
 ```
-
+### Objects
+Objects are written under each other. Example:
+```
+let nathanProfile = [{
+        profileId: "Nathan1990",
+        firstname: "Nathan",
+        lastname: "Neelis",
+        age: 29,
+        location: "Alkmaar",
+        interests: ["Mountainbike", "Swimming", "Games", "Movies"],
+        description: "Some story about me",
+        profilePicture: "039212313312.jpg"
+    },
+    {
+        profileId: "Nathan1900",
+        firstname: "Nathan",
+        lastname: "Neelis",
+        age: 29,
+        location: "Alkmaar",
+        interests: ["Mountainbike", "Swimming", "Games", "Movies"],
+        description: "Some story about me",
+        profilePicture: "039212313312.jpg"
+    }
+];
+```
 
 
 
