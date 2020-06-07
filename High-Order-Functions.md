@@ -50,6 +50,13 @@ let userBoardGames = users.filter( user => {
 })
 ```
 
+You can write this code even shorter:
+```
+let userBoardGames = users.filter(user => user.interests === "Board games");
+```
+
+### Map
+
 
 ## Resources
 https://developer.mozilla.org/en-US/docs/Glossary/Callback_function
