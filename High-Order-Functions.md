@@ -3,7 +3,7 @@ Higher-order functions are functions that use other functions.
 They can use a function by accepting them as an argument or by returning a function.
 
 For example:
-Accepting a function as an argument:
+Accepting a function as an argument, also known as an callback function:
 ```
 function search(req, res, next) {
   db.collection("friendshipData").find().toArray(done);
@@ -26,3 +26,17 @@ This code is part of my Friendship app. It is a function that if you go to the /
 3. When it has an array, it's going to execute the function done.  
 So here you can see that the function "done" can be used as an argument in the function "toArray".
 4. Function "done" then renders the search page with the data from the database.
+
+## Built-in Methods
+In Javascript there are built-in methods. These are functions that help us write easier and cleaner code. Examples of these built-in methods are: Filter, map & reduce. Before these were built-in features we had to write these functions ourselves. We did that by writing loops. In this research, I will look at each of the above-mentioned methods.
+
+### Filter
+Filter is a method that loops over an array and creates a new (filtered) array. The filter function uses another function, also called a callback, to create this new array with only the requested items.
+
+Here is an example of the filter function without the method
+
+
+## Resources
+https://developer.mozilla.org/en-US/docs/Glossary/Callback_function
+https://eloquentjavascript.net/05_higher_order.html
+https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function
