@@ -45,7 +45,7 @@ for (let i = 0; i < users.lenght; i++) {
 
 Here is the same example but then written with the filter method:
 ```
-let userBoardGames = users.filter( user => {
+let userBoardGames = users.filter(user => {
     return user.interests === "Board games";
 })
 ```
@@ -56,6 +56,29 @@ let userBoardGames = users.filter(user => user.interests === "Board games");
 ```
 
 ### Map
+Map is another higher-order function. Like filter, it loops through an array, but it creates a new array of all the values of a specific property. In this example, I will create a new array of all locations of my users.
+
+Example with the old code:
+```
+let locations = [];
+for (let i = 0; i < users.length; i++) {
+location.push(users[i].location);
+}
+```
+
+Example using map method:
+```
+let locations = users.map(user => {
+    return user.location;
+});
+
+```
+
+Or in short:
+```
+let locations = users.map(user => user.location);
+```
+
 
 
 ## Resources
