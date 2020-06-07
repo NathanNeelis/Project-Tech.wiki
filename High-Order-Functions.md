@@ -132,4 +132,12 @@ MDN. (2020b, January 3). First-class Function. Retrieved 7 June 2020, from https
   
 StackOverflow. (2018, November 1). find average of an array of objects. Retrieved 7 June 2020, from https://stackoverflow.com/questions/53106132/find-average-of-an-array-of-objects+  
   
-FreeCodeCamp. (2019, October 3). A Guide To The Reduce Method In Javascript​ Retrieved 7 June 2020, from https://www.freecodecamp.org/news/reduce-f47a7da511a9/   
+FreeCodeCamp. (2019, October 3). A Guide To The Reduce Method In Javascript​ Retrieved 7 June 2020, from https://www.freecodecamp.org/news/reduce-f47a7da511a9/  
+  
+Fun Fun Function. (2015a, June 21). Higher-order functions - Part 1 of Functional Programming in JavaScript [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=BMUiFMZr7vk. 
+  
+Fun Fun Function. (2015a, June 28). Map - Part 2 of Functional Programming in JavaScript [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=bCqtb-Z5YGQ  
+  
+Fun Fun Function. (2015, July 5). Reduce basics - Part 3 of Functional Programming in JavaScript [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=Wl98eZpkp-c&list=TLPQMDcwNjIwMjCylw4RxG5MJw&index=1  
+  
+Fun Fun Function. (2015a, July 20). Reduce Advanced - Part 4 of Functional Programming in JavaScript [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=1DMolJ2FrNY.   
