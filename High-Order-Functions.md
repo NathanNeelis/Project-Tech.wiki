@@ -79,9 +79,53 @@ Or in short:
 let locations = users.map(user => user.location);
 ```
 
+### Reduce
+The reduce method works a bit different than the filter and map methods.  
+Instead of working with just a callback function it needs another parameter. This additional parameter is its starting point. It needs a starting point to know where to start. This starting point can be for example a number, but it can also be an empty array or object.
+The things you can do with the reduce method are really broad. I will show some examples below.
 
+Our data pack:
+```
+const users = [{
+        name: "Nathan Neelis",
+        age: "29"
+        interests: "Cooking"
+
+  },
+    {
+        name: "Janno Random",
+        age: "20"
+        interests: "Games"
+  },
+    {
+        name: "Danny Random",
+        age: "25"
+        interests: "Games"
+  }
+];
+```
+
+  
+In this example, we will add all the ages of the users and see what the average age of our users is.
+
+```
+const average = users.reduce((total, next) => total + next.age, 0) / users.length;
+// 24,67
+
+```
+
+In this example, we will count how many users are interested in a specific hobby, which is closer to our user case of the Friendship app:
+```
+const count = users.reduce((tally, user) => {
+    tally[user.interests] = (tally[user.interests] || 0) + 1;
+    return tally;
+}, {});
+// Cooking: 1, Games: 2,
+```
 
 ## Resources
-https://developer.mozilla.org/en-US/docs/Glossary/Callback_function
-https://eloquentjavascript.net/05_higher_order.html
-https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function
+https://developer.mozilla.org/en-US/docs/Glossary/Callback_function  
+https://eloquentjavascript.net/05_higher_order.html  
+https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function  
+https://stackoverflow.com/questions/53106132/find-average-of-an-array-of-objects  
+https://www.freecodecamp.org/news/reduce-f47a7da511a9/  
