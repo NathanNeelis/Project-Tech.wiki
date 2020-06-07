@@ -6,7 +6,7 @@
 [Job Stories](https://github.com/NathanNeelis/Project-Tech/wiki/Job-stories)  
 [User flow](https://github.com/NathanNeelis/Project-Tech/wiki/User-flow)  
 [Requirement list](https://github.com/NathanNeelis/Project-Tech/wiki/Requirement-list)    
-[Linters || Code standards](https://github.com/NathanNeelis/Project-Tech/wiki/Linters-%7C%7C-Code-standards)  
+[Linters & Code standards](https://github.com/NathanNeelis/Project-Tech/wiki/Linters-&-Code-standards)  
 [Templating](https://github.com/NathanNeelis/Project-Tech/wiki/Templating)  
 [Editors | Extensions](https://github.com/NathanNeelis/Project-Tech/wiki/Editors-%7C-Extensions)  
 [Packages](https://github.com/NathanNeelis/Project-Tech/wiki/Packaging)  
