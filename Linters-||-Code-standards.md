@@ -47,11 +47,11 @@ I started off with making some basic rules;
 
 ### ES5 or ES6
 Mostly ES5 because I am still learning to write my code. 
-In the future all should become ES6. But for now:  
+In the future, all my code should become ES6. But for now:  
 * I am using Const / Let instead of VAR
 * Functions are written in ES5 for now
 * For loops are still written instead of ForEach
-* Where there is more logic to use ES6 or higher code it is accepted. 
+* Where there is more logic to use ES6 or higher, it is accepted. 
 For example this async / await function. This was cleaner and easier to write than a lot of callback functions.
 
 ```
