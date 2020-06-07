@@ -34,6 +34,21 @@ In Javascript there are built-in methods. These are functions that help us write
 Filter is a method that loops over an array and creates a new (filtered) array. The filter function uses another function, also called a callback, to create this new array with only the requested items.
 
 Here is an example of the filter function without the method
+```
+let userBoardGames =[];
+for (let i = 0; i < users.lenght; i++) {
+    if (users[i].species === "Board games"){
+        userBoardGames.push(users[i]);
+    }
+}
+```
+
+Here is the same example but then written with the filter method:
+```
+let userBoardGames = users.filter( user => {
+    return user.interests === "Board games";
+})
+```
 
 
 ## Resources
