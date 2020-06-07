@@ -27,7 +27,7 @@
 
 #### Week 4
 [Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
-[Research HOF](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
+[Research Hihger-order Functions](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
 
 #### Week 5
 [Research Prototype](https://github.com/NathanNeelis/Project-Tech/wiki)  
