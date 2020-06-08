@@ -130,8 +130,6 @@ EloquentJavascript. (n.d.). Higher-Order Functions :: Eloquent JavaScript. Retri
   
 MDN. (2020b, January 3). First-class Function. Retrieved 7 June 2020, from https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function  
   
-StackOverflow. (2018, November 1). find average of an array of objects. Retrieved 7 June 2020, from https://stackoverflow.com/questions/53106132/find-average-of-an-array-of-objects+  
-  
 StackOverFlow. (2018, November 1). find average of an array of objects. Retrieved 7 June 2020, from https://stackoverflow.com/questions/53106132/find-average-of-an-array-of-objects  
   
 FreeCodeCamp. (2019, October 3). A Guide To The Reduce Method In Javascript​ Retrieved 7 June 2020, from https://www.freecodecamp.org/news/reduce-f47a7da511a9/  
