@@ -109,7 +109,7 @@ const users = [{
 In this example, we will add all the ages of the users and see what the average age of our users is.
 
 ```
-const average = users.reduce((total, next) => total + next.age, 0) / users.length;
+const average = users.reduce((total, user) => total + user.age, 0) / users.length;
 // 24,67
 
 ```
