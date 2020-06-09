@@ -1,9 +1,9 @@
-## Looping
-Looping is used for iterating through data by running a block of code repeatedly.  
+# Loops
+**Looping is used for iterating through data by running a block of code repeatedly.  
 It loops through until a certain condition is met.  
-There are different ways of writing a loop:
+There are different ways of writing a loop:**
 
-### Basic for loop
+## Basic for loop
 ```
 const names = ["John", "Bob", "Mary", "Joe"];
 for (let i = 0; i < names.length; i++{
@@ -13,7 +13,7 @@ for (let i = 0; i < names.length; i++{
 ```
 So what this code does is:
 1. It makes a starting point of 0 `let i = 0;`
-2. It sets a condition, in this case, i should less than the length of the names array. `i < names.length`
+2. It sets a condition, in this case, i should be less than the length of the names array. `i < names.length`
 3. Then we need to let it iterate. We can do this by saying `i++` or for example `i--`
 
 This basic for loop is also used in my friendship app.  
@@ -38,7 +38,7 @@ For each object, this code builds a card from the profile picture, first name, a
   
 ![gif of app](https://raw.githubusercontent.com/NathanNeelis/Project-Tech/master/Styleguide/app/friendship-responsive.gif)
   
-### for of loop
+## for of loop
 This sort of loop works about the same as the basic for loop but is written in an easier and cleaner code.  
 ```
 const interests = ["Mountainbike", "Swimming", "Games", "Movies"];
@@ -53,7 +53,7 @@ The first argument in this case (hobbies) can be named however you like.
 The second argument refers to the array you want to filter over.  
 According to [codeSTACKr](https://www.youtube.com/watch?v=Kn06785pkJg) this way of the loop is a bit slower than the regular for loop.  
 
-### for in loop
+## for in loop
 This loop is used to loop through objects and their values.
 ```
 const users = {
@@ -69,7 +69,7 @@ for(key in users) console.log(users[key]);
 So this loops through an object. The variable "key" can be renamed however I like.  
 In this case, "Key" loops through the keys from the object and logs its values.  
 
-### Higher-order function loop - forEach
+## Higher-order function loop - forEach
 So the for loop can also be used as a higher-order function. This function is called forEach.  
 You take the variable of the array and use a forEach function on it. This function takes another function as its parameter, in the example below that function will console log all hobbies out of the interests array.
 
