@@ -84,3 +84,7 @@ So in the function "show" there is another function called "showMore". ShowMore 
 In the meanwhile, I also try to console log "scopeTwo" in the outer function while the variable is defined in the inner function. This variable still has a local scope and thus returns a reference error.  
 The two outer console logs are not even shown in the console log because of the earlier reference error. But they too will return a reference error.
 
+## Resources
+MDN. (2020d, May 31). Closures. Retrieved 9 June 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures  
+  
+Eloquent Javascript. (2018). Functions :: Eloquent JavaScript. Retrieved 9 June 2020, from https://eloquentjavascript.net/03_functions.html#h_XqQR5FlX+8  
