@@ -81,5 +81,6 @@ console.log(scopeTwo);
 // Reference error: scopeTwo is not defined
 ```
 So in the function "show" there is another function called "showMore". ShowMore console logs both variables. And returns upon executing the show function both values in a console log. Notice that the showMore function also has access to the value of the variable "scopeOne" that is in the outer function. This is the lexical scope.  
-In the meanwhile, I also try to console log "scopeTwo" in the outer function while the variable is defined in the inner function. This variable still has a local scope and thus returns a reference error.
+In the meanwhile, I also try to console log "scopeTwo" in the outer function while the variable is defined in the inner function. This variable still has a local scope and thus returns a reference error.  
+The two outer console logs are not even shown in the console log because of the earlier reference error. But they too will return a reference error.
 
