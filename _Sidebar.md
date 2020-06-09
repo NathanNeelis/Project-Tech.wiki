@@ -18,23 +18,19 @@
 [Static website](https://nathanneelis.github.io/Project-Tech/static/HTMLfiles/)  
 
 ## Front-End
-#### Week 2
-[Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
+#### Exercises
 [Exercises Tagname](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/elements-by-tag-name.html)
-
-#### Week 3
 [Exercises Mousetrail](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
 
-#### Week 4
-[Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
-[Research Hihger-order Functions](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
-
-#### Week 5
-[Research Prototype](https://github.com/NathanNeelis/Project-Tech/wiki)  
-[Research Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki)  
+#### A1
+[Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
+[Research Scope]()  
+[Research Context]()  
 [Research Closures](https://github.com/NathanNeelis/Project-Tech/wiki)  
-
-#### Week 6
+[Research Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki)  
+[Research Hihger-order Functions](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
+[Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
+[Research Prototype](https://github.com/NathanNeelis/Project-Tech/wiki)  
 [Async programming](https://github.com/NathanNeelis/Project-Tech/wiki)  
 
 ## Back-End
