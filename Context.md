@@ -1,4 +1,4 @@
-## context
+## What is context?
 The context is defined by the access to values of this, variables, objects, and functions.
 So there are two phases:
 1. Creation phase
