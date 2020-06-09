@@ -19,8 +19,8 @@
 
 ## Front-End
 #### Exercises
-[Exercises Tagname](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/elements-by-tag-name.html)
-[Exercises Mousetrail](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
+[Elements by Tagname](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/elements-by-tag-name.html)  
+[Mousetrail](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
 
 #### A1
 [Progressive-enhancement](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
