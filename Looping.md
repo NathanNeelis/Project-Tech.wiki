@@ -35,7 +35,9 @@ For each object, this code builds a card from the profile picture, first name, a
         </article>
         <% } %>
 ```
-
+  
+![gif of app](https://raw.githubusercontent.com/NathanNeelis/Project-Tech/master/Styleguide/app/friendship-responsive.gif)
+  
 ### for of loop
 This sort of loop works about the same as the basic for loop but is written in an easier and cleaner code.  
 ```
