@@ -78,3 +78,7 @@ interests.forEach( hobbies => {
 })
 // Mountainbike, Swimming, Games, Movies
 ```
+
+## Resources
+codeSTACKr. (2019, November 20). JavaScript Loops Made Easy [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=Kn06785pkJg  
+  
