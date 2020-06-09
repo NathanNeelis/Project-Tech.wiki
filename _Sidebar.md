@@ -23,14 +23,14 @@
 [Exercises Mousetrail](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
 
 #### A1
-[Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
-[Research Scope](https://github.com/NathanNeelis/Project-Tech/wiki/Scope)  
-[Research Context](https://github.com/NathanNeelis/Project-Tech/wiki/Context)  
-[Research Closures](https://github.com/NathanNeelis/Project-Tech/wiki)  
-[Research Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki)  
-[Research Hihger-order Functions](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
-[Research Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
-[Research Prototype](https://github.com/NathanNeelis/Project-Tech/wiki)  
+[Progressive-enhancement](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
+[Scope](https://github.com/NathanNeelis/Project-Tech/wiki/Scope)  
+[Context](https://github.com/NathanNeelis/Project-Tech/wiki/Context)  
+[Closures](https://github.com/NathanNeelis/Project-Tech/wiki)  
+[Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki)  
+[Hihger-order Functions](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
+[Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
+[Prototype](https://github.com/NathanNeelis/Project-Tech/wiki)  
 [Async programming](https://github.com/NathanNeelis/Project-Tech/wiki)  
 
 ## Back-End
