@@ -24,7 +24,7 @@
 
 #### A1
 [Research PE](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
-[Research Scope]()  
+[Research Scope](https://github.com/NathanNeelis/Project-Tech/wiki/Scope)  
 [Research Context](https://github.com/NathanNeelis/Project-Tech/wiki/Context)  
 [Research Closures](https://github.com/NathanNeelis/Project-Tech/wiki)  
 [Research Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki)  
