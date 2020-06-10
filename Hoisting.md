@@ -67,3 +67,8 @@ sayName();
 So in the example above the first console log gives an error because the value is not defined.  
 But the console log using the function "sayFullName" does work because the function gets hoisted.  
 So local scope hoisting works similar to global scope hoisting but on a smaller level.
+
+## Resources
+Sandhu, S. (2020, June 5). What is Hoisting in JavaScript? - JavaScript In Plain English. Retrieved 10 June 2020, from https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1  
+  
+MDN. (2020c, March 27). Hoisting. Retrieved 10 June 2020, from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
