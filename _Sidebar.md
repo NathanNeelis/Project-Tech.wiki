@@ -27,7 +27,7 @@
 [Scope](https://github.com/NathanNeelis/Project-Tech/wiki/Scope)  
 [Context](https://github.com/NathanNeelis/Project-Tech/wiki/Context)  
 [Closures](https://github.com/NathanNeelis/Project-Tech/wiki)  
-[Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki)  
+[Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki/Hoisting)  
 [Hihger-order Functions](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
 [Looping](https://github.com/NathanNeelis/Project-Tech/wiki/Looping)  
 [Prototype](https://github.com/NathanNeelis/Project-Tech/wiki)  
