@@ -12,7 +12,7 @@ So basically what he says is:**
 Not everybody has the latest technology, and like a person on the airport can have different reasons for using the technology. A person on an airport can use the horizontal walkway because he's got a lot of luggage and maybe even is tired. Thats the same for browsers. Not everyone has a shiny new computer with the best internet speed that is available. But it does make sense for them to be able to use the internet to complete their goals without having issues.
 
 ## What is Progressive Enhancement?
-Progressive Enhancement (PE) is a strategy for web design that puts his focus on the core web page content. After that, it enhances/adds more technical layers and features to the content as the user his browser/internet allows. 
+Progressive Enhancement (PE) is a strategy for web design that puts its focus on the core web page content. After that, it enhances/adds more technical layers and features to the content as the user his browser/internet allows. 
 
 > In short: It lets everyone use the website no matter how old your browser is or how slow your internet may be.
 
@@ -42,14 +42,6 @@ Always check if your feature works before using it in your JavaScript.
 ## Why use progressive enhancement?
 Because you use very basic web technology before adding more complex features you have a very strong foundation.
 Once you are convinced that your core experience is working without heavily relying on network speed, browser, and devices you can start adding complex features.
-
-
-## Cutting the mustard
-This is the name for a progressive enhancement technique where we develop a very basic experience for the website that uses HTML and only very basic CSS. It does not use JavaScript. 
-By using feature detection we can show this basic version to prehistoric browsers that don't make the cut.
-
-When a browser does make the cut also the javascript gets added in the mix and the class "enhanced" will be added to the HTML tag. By doing that also the enhanced CSS will be added. The JS will be loaded accordingly.
-
 
 ## How to start
 > Progressive enhancement means that the website can be used by everyone. So that means that the website also works without JavaScript.
