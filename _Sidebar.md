@@ -25,7 +25,7 @@
 #### A1
 [Progressive-enhancement](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
 [Scope](https://github.com/NathanNeelis/Project-Tech/wiki/Scope)  
-[Closures](https://github.com/NathanNeelis/Project-Tech/wiki)  
+[Closures](https://github.com/NathanNeelis/Project-Tech/wiki/Closure)  
 [Context](https://github.com/NathanNeelis/Project-Tech/wiki/Context)  
 [Hoisting](https://github.com/NathanNeelis/Project-Tech/wiki/Hoisting)  
 [Hihger-order Functions](https://github.com/NathanNeelis/Project-Tech/wiki/High-Order-Functions)  
