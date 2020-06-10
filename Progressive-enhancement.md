@@ -1,3 +1,8 @@
+This wiki about progressive enhancement excists out of 2 topics:
+* [Research](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement#Research)
+* [Code plan](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement#code-plan)
+
+
 # Research
 
 **So reading about Progressive Enhancement (PE), I found a very clear explanation from Christian Heilman in 2012. He compares PE wit an escalator and elevators.
