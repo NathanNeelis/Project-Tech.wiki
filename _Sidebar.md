@@ -23,7 +23,7 @@
 [Mousetrail](https://github.com/NathanNeelis/Project-Tech/blob/master/Exercises/mouse-trail.html) 
 
 #### A1
-[Progressive-enhancement](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
+[Progressive-enhancement & code plan](https://github.com/NathanNeelis/Project-Tech/wiki/Progressive-enhancement)  
 [Scope](https://github.com/NathanNeelis/Project-Tech/wiki/Scope)  
 [Closures](https://github.com/NathanNeelis/Project-Tech/wiki/Closure)  
 [Context](https://github.com/NathanNeelis/Project-Tech/wiki/Context)  
