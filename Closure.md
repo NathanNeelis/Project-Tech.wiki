@@ -1,7 +1,8 @@
 ## What is closure?
-So in a previous research we talked about scope. Closure has a lot to do with the lexical scope.   
-A closure has a function, also called the outer function, and an inner function or even multiple. This inner function still has access to the variables defined in the outer function. So the inner function creates a closure over the outer function.  
-An example:  
+So in a previous research we talked about scope. Closure has a lot to do with the lexical scope.  
+A closure has a function, also called the outer function, and an inner function or even multiple.  
+This inner function still has access to the variables defined in the outer function.  
+So the inner function creates a closure over the outer function. An example:  
 ```
 function sayName(x, y) {
     let age = 29;
@@ -30,9 +31,10 @@ var funct = function funct(){
 
 funct();
 ```
-So the function "funct" is called and runs defining values to variables that get logged in the console in function "funct2". Then function "funct2" is called as a callback function in a setTimeout. This means that the function "funct" is now completed. But a second later the data still gets logged in the console although it should now be out of its scope since the outer function has already run.  
+So the function "funct" is called and runs, defining values to variables. These variables get logged in the console in function "funct2".  
+Then function "funct2" is called as a callback function in a setTimeout. This means that the function "funct" is now completed.  
   
-So funct2 closes over the scope of funct and continues to have access to it.
+But a second later the data still gets logged in the console. Although it should now be out of its scope since the outer function has already run. So funct2 closes over the scope of funct and continues to have access to it.
 
 
 ## Resources
