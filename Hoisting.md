@@ -14,8 +14,7 @@ function sayName (){ // This function decleration gets stored in memory
 
 sayName() // the call to function does not get saved in memory
 ```
-When a variable gets hoisted it means that the declaration gets saved in memory but the value does not.  
-So the variable's value as of that moment is always "undefined". 
+When a variable gets hoisted it means that the declaration gets saved in memory but the value does not. So the variable's value as of that moment is always "undefined". 
 
 #### Context
 In the previous chapter, I researched: context. And this has everything to do with context.  
