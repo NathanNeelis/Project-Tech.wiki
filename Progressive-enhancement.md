@@ -56,8 +56,19 @@ Start from a baseline that is accessible for everyone. After that you start addi
 ### Just plain HTML
 So because I am building this application like a cake, I started with the basic HTML layer before adding CSS and Javascript. Be aware, pages like this are purely functional and semantic. Image this: People that have very low visibility or are blind might even experience a website in this form. Below here are some images of the key pages with just HTML coding. You will see that the feature still works but isn't as beautiful as should with css and javascript.
 
+![html only](https://raw.githubusercontent.com/NathanNeelis/Project-Tech/master/Styleguide/PE/PE_HTML-only.jpg)
 
+### Adding CSS in the mix
+So the second layer of the cake is making the website beautiful so that users actually experience some sort of user experience visiting my application.  
+  
+![html and css](https://raw.githubusercontent.com/NathanNeelis/Project-Tech/master/Styleguide/PE/PE_HTML-CSS-complete.jpg)
 
+### Adding the javascript layer
+So to top of our cake to make it the best cake ever I am adding some javascript to the application.  
+The javascript is still a working progress but in the example below, it checks if my javascript file is loaded. If not it shows the basic CSS version, but if it is loaded the upload file button gets styled. If you now upload a file you will see in the same button which file you are trying to upload.  
+This gif has a 3 second rotation so be patient!  
+
+![extra js](https://raw.githubusercontent.com/NathanNeelis/Project-Tech/master/Styleguide/PE/PE_plus_JS.gif)
 
 ## Resources
 video2brain. (2012). Progressive Enhancement [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=U38dyJhpUnA  
